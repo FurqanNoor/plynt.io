@@ -1,18 +1,14 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
 import { auth } from "@/auth";
-import { ReactNode } from "react";
+import type { Metadata } from "next";
 import { SessionProvider } from "next-auth/react";
+import localFont from "next/font/local";
+import { ReactNode } from "react";
+import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
+const Font = localFont({
+  src: "./fonts/basiersquare.woff2",
+  style: "regular",
 });
 
 export const metadata: Metadata = {
@@ -25,13 +21,9 @@ const RootLayout = async ({ children }: { children: ReactNode }) => {
   const session = await auth();
 
   return (
-    <html lang="en">
+    <html lang="en" className={Font.className}>
       <SessionProvider session={session}>
-        <body
-          className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-        >
-          {children}
-        </body>
+        <body>{children}</body>
       </SessionProvider>
     </html>
   );

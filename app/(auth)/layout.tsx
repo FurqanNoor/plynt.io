@@ -8,11 +8,7 @@ const layout = async ({ children }: { children: ReactNode }) => {
   if (session) redirect("/dashboard");
 
   return (
-    <main className="bg-stone-950">
-      <div className="flex flex-row gap-3">
-        <h1 className="text-2xl font-semibold text-white">Plynt</h1>
-      </div>
-
+    <main>
       <div>{children}</div>
     </main>
   );
