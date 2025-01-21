@@ -59,8 +59,22 @@ export default function AuthForm({ type }: AuthFormProps) {
           description: type === "signIn" ? "Signed in successfully" : "Account created successfully",
         })
         router.push("/dashboard")
+
+        // Log user information for debugging
+        console.log("Login successful. User information:")
+        console.log("Email:", data.email)
+        if (data.name) {
+          console.log("Name:", data.name)
+        }
+        console.log("Auth result:", result)
+
+        // You might want to fetch additional user data here if available
+        // For example, if you have a user profile API:
+        // const userProfile = await fetchUserProfile(result.user.id)
+        // console.log("User profile:", userProfile)
       }
-    } catch {
+    } catch (error) {
+      console.error("Login error:", error)
       toast({
         title: "Error",
         description: "An unexpected error occurred",
@@ -73,7 +87,7 @@ export default function AuthForm({ type }: AuthFormProps) {
 
   const handleProviderSignIn = (provider: string) => {
     setIsLoading(true)
-    signIn(provider, { callbackUrl: "/dashboard" })
+    signIn(provider, { callbackUrl: "/my-profile" })
   }
 
   return (
