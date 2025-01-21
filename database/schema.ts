@@ -14,6 +14,7 @@ import {
     id: uuid("id").notNull().primaryKey().defaultRandom().unique(),
     name: varchar("name", { length: 255 }).notNull(),
     email: text("email").notNull().unique(),
+    password: text("password").notNull(),
     profilePicture: text("profile_picture"),
     provider: varchar("provider", { length: 50 }).notNull(),
     lastActivityDate: date("last_activity_date").defaultNow(),

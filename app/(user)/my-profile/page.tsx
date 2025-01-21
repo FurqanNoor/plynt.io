@@ -1,20 +1,17 @@
-import { auth, signOut } from "@/auth"
-import { Button } from "@/components/ui/button"
-import { redirect } from "next/navigation"
+import { auth, signOut } from "@/auth";
+import { Button } from "@/components/ui/button";
+import { redirect } from "next/navigation";
 
 export default async function ProfileAndLogoutPage() {
-  const session = await auth()
+  const session = await auth();
 
   if (!session) {
-    redirect("/")
+    redirect("/");
   }
 
-  // Log user information for debugging
-  console.log("User session:", JSON.stringify(session, null, 2))
-
   async function handleLogout() {
-    "use server"
-    await signOut()
+    "use server";
+    await signOut();
   }
 
   return (
@@ -28,7 +25,6 @@ export default async function ProfileAndLogoutPage() {
           <p>
             <strong>Email:</strong> {session.user?.email || "N/A"}
           </p>
-          {/* Add more user information here as needed */}
         </div>
         <form action={handleLogout}>
           <Button type="submit" className="w-full">
@@ -37,6 +33,5 @@ export default async function ProfileAndLogoutPage() {
         </form>
       </div>
     </div>
-  )
+  );
 }
-
