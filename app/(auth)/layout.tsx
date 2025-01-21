@@ -8,8 +8,10 @@ const layout = async ({ children }: { children: ReactNode }) => {
   if (session) redirect("/my-profile");
 
   return (
-    <main>
-      <div>{children}</div>
+    <main className="text-stone-100">
+      <div>
+        <div className="">{children}</div>
+      </div>
     </main>
   );
 };

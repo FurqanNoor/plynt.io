@@ -1,5 +1,5 @@
 export const FIELD_NAMES = {
-  name: "Full name",
+  name: "Name",
   email: "Email",
   password: "Password",
 };
