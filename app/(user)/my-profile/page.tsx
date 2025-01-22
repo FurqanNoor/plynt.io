@@ -15,7 +15,7 @@ export default async function ProfileAndLogoutPage() {
   }
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100">
+    <div className="text-black flex flex-col items-center justify-center min-h-screen bg-gray-100">
       <div className="p-8 bg-white rounded-lg shadow-md">
         <h1 className="text-2xl font-bold mb-4">My Profile</h1>
         <div className="mb-4">
