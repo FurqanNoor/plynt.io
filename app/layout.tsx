@@ -23,7 +23,7 @@ const RootLayout = async ({ children }: { children: ReactNode }) => {
   return (
     <html lang="en" className={Font.className}>
       <SessionProvider session={session}>
-        <body className="bg-stone-950">{children}</body>
+        <body className="glow-effect">{children}</body>
       </SessionProvider>
     </html>
   );
