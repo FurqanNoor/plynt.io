@@ -2,7 +2,7 @@ import React from "react";
 
 const Hero: React.FC = () => {
   return (
-    <div className="flex flex-col justify-center items-center mt-72 text-center">
+    <div className="flex flex-col justify-center items-center mt-72 text-center md:pb-64 pb-16">
       <div className="max-w-3xl">
         <h1 className="text-5xl font-bold mb-4">
           Transform Your Habits,{" "}

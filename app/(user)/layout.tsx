@@ -6,6 +6,7 @@ import { eq } from "drizzle-orm";
 import { after } from "next/server";
 import { ReactNode } from "react";
 import Navbar from "../../components/Navbar";
+import Footer from "@/components/Footer";
 
 const Layout = async ({ children }: { children: ReactNode }) => {
   const session = await auth();
@@ -33,6 +34,7 @@ const Layout = async ({ children }: { children: ReactNode }) => {
       <div className="">
         <Navbar session={session} />
         <div>{children}</div>
+        <Footer/>
       </div>
     </main>
   );

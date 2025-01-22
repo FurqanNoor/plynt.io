@@ -7,6 +7,7 @@ import { ReactNode } from "react";
 import Navbar from "../../components/Navbar";
 import { after } from "next/server";
 import Hero from "@/components/Hero";
+import Footer from "@/components/Footer";
 
 const Layout = async ({ children }: { children: ReactNode }) => {
   const session = await auth();
@@ -35,6 +36,7 @@ const Layout = async ({ children }: { children: ReactNode }) => {
         <Navbar session={session} />
         <Hero />
         <div>{children}</div>
+        <Footer/>
       </div>
     </main>
   );
