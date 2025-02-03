@@ -7,7 +7,7 @@ import "./globals.css";
 
 
 const Font = localFont({
-  src: "./fonts/basiersquare.woff2",
+  src: "./fonts/Manrope-VariableFont_wght.ttf",
   style: "regular",
 });
 
@@ -23,7 +23,7 @@ const RootLayout = async ({ children }: { children: ReactNode }) => {
   return (
     <html lang="en" className={Font.className}>
       <SessionProvider session={session}>
-        <body className="bg-stone-950 glow-effect">{children}</body>
+        <body>{children}</body>
       </SessionProvider>
     </html>
   );

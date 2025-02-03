@@ -21,7 +21,7 @@ const Navbar = ({ session }: { session: Session | null }) => {
   };
 
   return (
-    <header className="w-full border-b border-gray-900">
+    <header className="w-full border-b border-neutral-900">
       <div className="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
         <Link href="/" className="tracking-wide text-white font-bold text-xl">
           Plynt
@@ -33,7 +33,7 @@ const Navbar = ({ session }: { session: Session | null }) => {
                 <li>
                   <Link
                     href="/pricing"
-                    className="text-stone-300 text-base hover:text-purple-300"
+                    className="text-neutral-300 text-base hover:text-blue-500"
                   >
                     Pricing
                   </Link>
@@ -41,7 +41,7 @@ const Navbar = ({ session }: { session: Session | null }) => {
                 <li>
                   <Link
                     href="/sign-in"
-                    className="text-stone-300 text-base hover:text-purple-300"
+                    className="text-neutral-300 text-base hover:text-blue-500"
                   >
                     Login
                   </Link>
@@ -52,7 +52,7 @@ const Navbar = ({ session }: { session: Session | null }) => {
                 <li>
                   <Link
                     href="/dashboard"
-                    className="text-stone-300 text-base hover:text-purple-300"
+                    className="text-neutral-300 text-base hover:text-blue-500"
                   >
                     Dashboard
                   </Link>
@@ -60,7 +60,7 @@ const Navbar = ({ session }: { session: Session | null }) => {
                 <li>
                   <Link
                     href="/explore"
-                    className="text-stone-300 text-base hover:text-purple-300"
+                    className="text-neutral-300 text-base hover:text-blue-500"
                   >
                     Explore
                   </Link>
@@ -68,7 +68,7 @@ const Navbar = ({ session }: { session: Session | null }) => {
                 <li>
                   <Link
                     href="/feed"
-                    className="text-stone-300 text-base hover:text-purple-300"
+                    className="text-neutral-300 text-base hover:text-blue-500"
                   >
                     Feed
                   </Link>
@@ -76,7 +76,7 @@ const Navbar = ({ session }: { session: Session | null }) => {
                 <li>
                   <Link
                     href="/leaderboard"
-                    className="text-stone-300 text-base hover:text-purple-300"
+                    className="text-neutral-300 text-base hover:text-blue-500"
                   >
                     Leaderboard
                   </Link>
@@ -104,7 +104,7 @@ const Navbar = ({ session }: { session: Session | null }) => {
                 <li>
                   <Link
                     href="/pricing"
-                    className="text-stone-300 text-base hover:text-purple-300"
+                    className="text-neutral-300 text-base hover:text-blue-500"
                   >
                     Pricing
                   </Link>
@@ -112,7 +112,7 @@ const Navbar = ({ session }: { session: Session | null }) => {
                 <li>
                   <Link
                     href="/sign-in"
-                    className="text-stone-300 text-base hover:text-purple-300"
+                    className="text-neutral-300text-base hover:text-blue-500"
                   >
                     Login
                   </Link>
@@ -126,7 +126,7 @@ const Navbar = ({ session }: { session: Session | null }) => {
                       src={session.user?.image || undefined}
                       alt={session.user?.name || "User"}
                     />
-                    <AvatarFallback className="bg-gray-700 text-white">
+                    <AvatarFallback className="bg-neutral-600 text-white">
                       {getInitials(session.user?.name || "User")}
                     </AvatarFallback>
                   </Avatar>

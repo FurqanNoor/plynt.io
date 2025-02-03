@@ -35,7 +35,7 @@ const ProgressGrid = () => {
         blockMargin={4}
         theme={{
           light: ["hsl(0, 0%, 92%)", "firebrick"],
-          dark: ["#333", "rgb(214, 16, 174)"],
+          dark: ["#333", "rgb(59, 130, 246)"],
         }}
       />
     </div>

@@ -7,9 +7,9 @@ import React from "react";
 
 const DashboardPage = () => {
   return (
-    <div className="max-w-6xl mx-auto min-h-screen flex flex-col gap-6 px-4 py-10">
+    <div className="max-w-6xl mx-auto flex flex-col gap-6 px-4 pt-12 mb-20">
       {/* Progress Grid at the top */}
-      <div className="mb-6">
+      <div>
         <ProgressGrid />
       </div>
 

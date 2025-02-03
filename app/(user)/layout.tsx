@@ -30,7 +30,7 @@ const Layout = async ({ children }: { children: ReactNode }) => {
   });
 
   return (
-    <main className="flex min-h-screen flex-1 flex-col bg-top bg-stone-950 text-white glow-effect">
+    <main className="flex min-h-screen flex-1 flex-col bg-top bg-neutral-950 text-neutral-300">
       <div className="">
         <Navbar session={session} />
         <div>{children}</div>
